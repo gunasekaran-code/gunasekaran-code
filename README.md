@@ -94,6 +94,7 @@ contact    : https://gunadev-portfolio.netlify.app
 - **Max Car Wash** → [maxwaterwash.com](https://maxwaterwash.com)
 - **Max Travels** → [maxtravelstamilnadu.com](https://maxtravelstamilnadu.com)
 - **GJ Decoration & Event Management** → [gj-decoration-event.com](https://gj-decoration-event.com)
+- **The Detailing Gangster** → [the-detailing-gangster.gunasekaran-code.workers.dev](https://the-detailing-gangster.gunasekaran-code.workers.dev)
 
 ---
 
