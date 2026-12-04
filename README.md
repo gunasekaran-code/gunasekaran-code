@@ -50,18 +50,16 @@ const guna = {
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=gunasekaran-code&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=8957e5&text_color=c9d1d9" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gunasekaran-code&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" />
+![Followers](https://img.shields.io/github/followers/gunasekaran-code?style=for-the-badge&logo=github&color=1f6feb&labelColor=0d1117)
+![Repos](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/gunasekaran-code&query=$.public_repos&label=Repos&style=for-the-badge&logo=github&color=8957e5&labelColor=0d1117)
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=gunasekaran-code&theme=tokyonight&hide_border=true&background=0d1117&ring=58a6ff&fire=8957e5&currStreakLabel=58a6ff" />
+<img src="https://streak-stats.demolab.com/?user=gunasekaran-code&theme=tokyonight&hide_border=true&background=0d1117" alt="streak" />
 
-<img src="https://github-profile-trophy.vercel.app/?username=gunasekaran-code&theme=onedark&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" />
+<img src="https://ghchart.rshah.org/1f6feb/gunasekaran-code" alt="contributions" width="100%" />
+
+<img src="https://raw.githubusercontent.com/gunasekaran-code/gunasekaran-code/output/github-metrics.svg" alt="metrics" width="100%" />
 
 </div>
-
-### 📈 Contribution Graph
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=gunasekaran-code&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&area_color=1f6feb&hide_border=true" />
 
 ---
 
@@ -117,13 +115,6 @@ Premium car detailing & washing website
 </td>
 </tr>
 </table>
-
-<div align="center">
-
-[![Top Repos](https://github-readme-stats.vercel.app/api/pin/?username=gunasekaran-code&repo=Max-Car-Wash-Client&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff)](https://github.com/gunasekaran-code/Max-Car-Wash-Client)
-[![Top Repos](https://github-readme-stats.vercel.app/api/pin/?username=gunasekaran-code&repo=max-travels-client&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff)](https://github.com/gunasekaran-code/max-travels-client)
-
-</div>
 
 ---
 
