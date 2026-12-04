@@ -83,6 +83,7 @@ contact    : https://gunadev-portfolio.netlify.app
 | [🏫 School Management](https://github.com/gunasekaran-code/school_project) | Django + Ionic school management system | Django · Ionic · TypeScript |
 | [✈️ Max Travels](https://github.com/gunasekaran-code/max-travels-client) | Car rental & travel booking platform | Next.js 15 · TypeScript |
 | [🎉 GJ Decoration & Event Management](https://github.com/gunasekaran-code/GJ-Event-Management.git) | Wedding & event plannin & decoration | Next.js · TypeScript |
+| [🚗 The Detailing Gangster](https://github.com/gunasekaran-code/The-Detailing-Gangster.git) | Premium car detailing & washing website | Next.js 15 · TypeScript · Tailwind CSS |
 
 ---
 
