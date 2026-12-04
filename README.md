@@ -26,7 +26,7 @@ contact    : https://gunadev-portfolio.netlify.app
 
 ---
 
-### 🛠️ Tech Stack
+### 🛠️ Tech Stack's
 
 <p>
   <!-- Backend -->
