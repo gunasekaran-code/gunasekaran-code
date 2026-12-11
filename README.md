@@ -127,7 +127,7 @@ Premium car detailing & washing website
 | 🚗 Max Car Wash | [maxwaterwash.com](https://maxwaterwash.com) |
 | ✈️ Max Travels | [maxtravelstamilnadu.com](https://maxtravelstamilnadu.com) |
 | 🎉 GJ Decoration & Events | [gj-decoration-event.com](https://gj-decoration-event.com) |
-| ✨ The Detailing Gangster | [the-detailing-gangster.gunasekaran-code.workers.dev](https://the-detailing-gangster.gunasekaran-code.workers.dev) |
+| ✨ The Detailing Gangster | [thedetailinggangster.com](https://thedetailinggangster.com/) |
 
 ---
 
